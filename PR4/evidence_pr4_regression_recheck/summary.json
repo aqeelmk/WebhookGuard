@@ -1,0 +1,10 @@
+{
+  "local_http_scenarios": 17,
+  "guarded_scenarios_matched_expected": 17,
+  "guarded_assertion_failures": [],
+  "concurrency_requests": 12,
+  "baseline_concurrent_fulfillment_count": 12,
+  "guarded_concurrent_fulfillment_count": 1,
+  "test_character": "synthetic, developer-authored; not independent adversarial validation",
+  "timestamp_utc": "2026-11-28T12:26:06Z"
+}

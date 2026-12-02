@@ -1,0 +1,45 @@
+valid_payment             baseline accept                 paid     fulfillment=1
+valid_payment             guard    accept                 paid     fulfillment=1
+missing_signature         baseline accept                 paid     fulfillment=1
+missing_signature         guard    reject                 pending  fulfillment=0
+forged_signature          baseline accept                 paid     fulfillment=1
+forged_signature          guard    reject                 pending  fulfillment=0
+tampered_amount           baseline accept                 paid     fulfillment=1
+tampered_amount           guard    reject                 pending  fulfillment=0
+stale_signed              baseline accept                 paid     fulfillment=1
+stale_signed              guard    reject                 pending  fulfillment=0
+future_signed             baseline accept                 paid     fulfillment=1
+future_signed             guard    reject                 pending  fulfillment=0
+malformed_json            baseline reject                 pending  fulfillment=0
+malformed_json            guard    reject                 pending  fulfillment=0
+unsupported_type          baseline reject                 pending  fulfillment=0
+unsupported_type          guard    reject                 pending  fulfillment=0
+wrong_amount              baseline accept                 paid     fulfillment=1
+wrong_amount              guard    reject                 pending  fulfillment=0
+wrong_currency            baseline accept                 paid     fulfillment=1
+wrong_currency            guard    reject                 pending  fulfillment=0
+header_body_id_mismatch   baseline accept                 paid     fulfillment=1
+header_body_id_mismatch   guard    reject                 pending  fulfillment=0
+duplicate_redelivery      baseline accept,accept          paid     fulfillment=2
+duplicate_redelivery      guard    accept,ignore          paid     fulfillment=1
+conflicting_id            baseline accept,accept          paid     fulfillment=2
+conflicting_id            guard    accept,reject          paid     fulfillment=1
+late_failure              baseline accept,accept          failed   fulfillment=1
+late_failure              guard    accept,ignore          paid     fulfillment=1
+parallel_duplicates       baseline accept,accept,accept,accept,accept,accept,accept,accept,accept,accept,accept,accept paid     fulfillment=12
+parallel_duplicates       guard    ignore,accept,ignore,ignore,ignore,ignore,ignore,ignore,ignore,ignore,ignore,ignore paid     fulfillment=1
+valid_refund              baseline accept,accept          refunded fulfillment=1
+valid_refund              guard    accept,accept          refunded fulfillment=1
+restart_persistence       baseline accept,accept          paid     fulfillment=2
+restart_persistence       guard    accept,ignore          paid     fulfillment=1
+
+SUMMARY {
+  "local_http_scenarios": 17,
+  "guarded_scenarios_matched_expected": 17,
+  "guarded_assertion_failures": [],
+  "concurrency_requests": 12,
+  "baseline_concurrent_fulfillment_count": 12,
+  "guarded_concurrent_fulfillment_count": 1,
+  "test_character": "synthetic, developer-authored; not independent adversarial validation",
+  "timestamp_utc": "2026-11-12T09:25:21Z"
+}

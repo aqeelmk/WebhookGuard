@@ -1,0 +1,32 @@
+PASS valid_whitespace          requests= 1 state=paid    fulfills=1
+PASS unicode_extra_field       requests= 1 state=paid    fulfills=1
+PASS boolean_amount            requests= 1 state=pending fulfills=0
+PASS fractional_amount         requests= 1 state=pending fulfills=0
+PASS nan_amount                requests= 1 state=pending fulfills=0
+PASS duplicate_nested_field    requests= 1 state=pending fulfills=0
+PASS signed_repeated_amount    requests= 1 state=pending fulfills=0
+PASS expired_310s              requests= 1 state=pending fulfills=0
+PASS future_310s               requests= 1 state=pending fulfills=0
+PASS same_id_new_encoding      requests= 2 state=paid    fulfills=1
+PASS late_failure_after_paid   requests= 2 state=paid    fulfills=1
+FAIL parallel_32_copies: [Errno 104] Connection reset by peer
+FAIL parallel_32_event_ids: [Errno 104] Connection reset by peer
+PASS unknown_order             requests= 1 state=pending fulfills=0
+PASS lowercase_currency        requests= 1 state=pending fulfills=0
+PASS oversized_message         requests= 1 state=pending fulfills=0
+PASS mutated_signature         requests= 1 state=pending fulfills=0
+PASS missing_signature         requests= 1 state=pending fulfills=0
+SUMMARY {
+  "test_type": "post-PR3 locally designed boundary and concurrency checks, not independently sourced/provider test",
+  "total_cases": 18,
+  "passed": 16,
+  "failed": [
+    "parallel_32_copies",
+    "parallel_32_event_ids"
+  ],
+  "total_http_requests": 18,
+  "stripe_provider_events": 0,
+  "multi_node_tests": 0,
+  "fault_injection_trials": 0,
+  "note": "Early parser/size rejections can occur before the audit table is written. No production claim."
+}

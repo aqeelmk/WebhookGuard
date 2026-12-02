@@ -13,6 +13,3 @@ venv/
 *.pdf
 *.docx
 *.pptx
-evidence*/
-*.csv
-*_run.txt

@@ -1,0 +1,4 @@
+duplicate_json_key: PASS; decision=reject; reason=duplicate_json_key; fulfillment=0; audit_rows=1
+nonfinite_json_constant: PASS; decision=reject; reason=nonfinite_json_constant; fulfillment=0; audit_rows=1
+valid_signed_payment: PASS; decision=accept; reason=order_updated; fulfillment=1; audit_rows=1
+TOTAL: 3/3 passed

@@ -1,0 +1,400 @@
+[
+  {
+    "case": "valid_whitespace",
+    "passed": true,
+    "requests": 1,
+    "final_status": "paid",
+    "fulfillment_count": 1,
+    "http_statuses": [
+      200
+    ],
+    "decisions": [
+      "accept"
+    ],
+    "audit_records": 1,
+    "processed_events": 1
+  },
+  {
+    "case": "unicode_extra_field",
+    "passed": true,
+    "requests": 1,
+    "final_status": "paid",
+    "fulfillment_count": 1,
+    "http_statuses": [
+      200
+    ],
+    "decisions": [
+      "accept"
+    ],
+    "audit_records": 1,
+    "processed_events": 1
+  },
+  {
+    "case": "boolean_amount",
+    "passed": true,
+    "requests": 1,
+    "final_status": "pending",
+    "fulfillment_count": 0,
+    "http_statuses": [
+      422
+    ],
+    "decisions": [
+      "reject"
+    ],
+    "audit_records": 1,
+    "processed_events": 0
+  },
+  {
+    "case": "fractional_amount",
+    "passed": true,
+    "requests": 1,
+    "final_status": "pending",
+    "fulfillment_count": 0,
+    "http_statuses": [
+      422
+    ],
+    "decisions": [
+      "reject"
+    ],
+    "audit_records": 1,
+    "processed_events": 0
+  },
+  {
+    "case": "nan_amount",
+    "passed": true,
+    "requests": 1,
+    "final_status": "pending",
+    "fulfillment_count": 0,
+    "http_statuses": [
+      400
+    ],
+    "decisions": [
+      "reject"
+    ],
+    "audit_records": 1,
+    "processed_events": 0
+  },
+  {
+    "case": "duplicate_nested_field",
+    "passed": true,
+    "requests": 1,
+    "final_status": "pending",
+    "fulfillment_count": 0,
+    "http_statuses": [
+      400
+    ],
+    "decisions": [
+      "reject"
+    ],
+    "audit_records": 1,
+    "processed_events": 0
+  },
+  {
+    "case": "signed_repeated_amount",
+    "passed": true,
+    "requests": 1,
+    "final_status": "pending",
+    "fulfillment_count": 0,
+    "http_statuses": [
+      400
+    ],
+    "decisions": [
+      "reject"
+    ],
+    "audit_records": 1,
+    "processed_events": 0
+  },
+  {
+    "case": "expired_310s",
+    "passed": true,
+    "requests": 1,
+    "final_status": "pending",
+    "fulfillment_count": 0,
+    "http_statuses": [
+      401
+    ],
+    "decisions": [
+      "reject"
+    ],
+    "audit_records": 1,
+    "processed_events": 0
+  },
+  {
+    "case": "future_310s",
+    "passed": true,
+    "requests": 1,
+    "final_status": "pending",
+    "fulfillment_count": 0,
+    "http_statuses": [
+      401
+    ],
+    "decisions": [
+      "reject"
+    ],
+    "audit_records": 1,
+    "processed_events": 0
+  },
+  {
+    "case": "same_id_new_encoding",
+    "passed": true,
+    "requests": 2,
+    "final_status": "paid",
+    "fulfillment_count": 1,
+    "http_statuses": [
+      200,
+      409
+    ],
+    "decisions": [
+      "accept",
+      "reject"
+    ],
+    "audit_records": 2,
+    "processed_events": 1
+  },
+  {
+    "case": "late_failure_after_paid",
+    "passed": true,
+    "requests": 2,
+    "final_status": "paid",
+    "fulfillment_count": 1,
+    "http_statuses": [
+      200,
+      200
+    ],
+    "decisions": [
+      "accept",
+      "ignore"
+    ],
+    "audit_records": 2,
+    "processed_events": 2
+  },
+  {
+    "case": "parallel_32_copies",
+    "passed": true,
+    "requests": 32,
+    "final_status": "paid",
+    "fulfillment_count": 1,
+    "http_statuses": [
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200
+    ],
+    "decisions": [
+      "ignore",
+      "accept",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore"
+    ],
+    "audit_records": 32,
+    "processed_events": 1
+  },
+  {
+    "case": "parallel_32_event_ids",
+    "passed": true,
+    "requests": 32,
+    "final_status": "paid",
+    "fulfillment_count": 1,
+    "http_statuses": [
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200
+    ],
+    "decisions": [
+      "ignore",
+      "accept",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore",
+      "ignore"
+    ],
+    "audit_records": 32,
+    "processed_events": 32
+  },
+  {
+    "case": "unknown_order",
+    "passed": true,
+    "requests": 1,
+    "final_status": "pending",
+    "fulfillment_count": 0,
+    "http_statuses": [
+      422
+    ],
+    "decisions": [
+      "reject"
+    ],
+    "audit_records": 1,
+    "processed_events": 0
+  },
+  {
+    "case": "lowercase_currency",
+    "passed": true,
+    "requests": 1,
+    "final_status": "pending",
+    "fulfillment_count": 0,
+    "http_statuses": [
+      422
+    ],
+    "decisions": [
+      "reject"
+    ],
+    "audit_records": 1,
+    "processed_events": 0
+  },
+  {
+    "case": "oversized_message",
+    "passed": true,
+    "requests": 1,
+    "final_status": "pending",
+    "fulfillment_count": 0,
+    "http_statuses": [
+      413
+    ],
+    "decisions": [
+      "pre_policy_error"
+    ],
+    "audit_records": 0,
+    "processed_events": 0
+  },
+  {
+    "case": "mutated_signature",
+    "passed": true,
+    "requests": 1,
+    "final_status": "pending",
+    "fulfillment_count": 0,
+    "http_statuses": [
+      401
+    ],
+    "decisions": [
+      "reject"
+    ],
+    "audit_records": 1,
+    "processed_events": 0
+  },
+  {
+    "case": "missing_signature",
+    "passed": true,
+    "requests": 1,
+    "final_status": "pending",
+    "fulfillment_count": 0,
+    "http_statuses": [
+      401
+    ],
+    "decisions": [
+      "reject"
+    ],
+    "audit_records": 1,
+    "processed_events": 0
+  }
+]
