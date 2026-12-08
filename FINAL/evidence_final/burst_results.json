@@ -1,0 +1,2150 @@
+[
+  {
+    "workers": 8,
+    "variant": "same_id",
+    "trial": 1,
+    "attempted": 32,
+    "completed": 32,
+    "errors": 0,
+    "accepted": 1,
+    "observed": [
+      "paid",
+      1
+    ],
+    "audit_rows": 32,
+    "event_rows": 1,
+    "median_ms": 13.693,
+    "p95_ms": 39.908,
+    "responses": [
+      {
+        "http": 200,
+        "decision": "accept",
+        "ms": 8.351
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 27.764
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 17.934
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 15.709
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 41.176
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 32.775
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 14.146
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 12.28
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 24.096
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 7.85
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 14.727
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 39.908
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 13.427
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 10.891
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 8.461
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 7.059
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 10.278
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 7.408
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 15.299
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 8.324
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 9.858
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 14.77
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 25.676
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 25.617
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 16.004
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 9.123
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 7.704
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 9.866
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 7.726
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 13.959
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 25.302
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 6.629
+      }
+    ]
+  },
+  {
+    "workers": 8,
+    "variant": "same_id",
+    "trial": 2,
+    "attempted": 32,
+    "completed": 32,
+    "errors": 0,
+    "accepted": 1,
+    "observed": [
+      "paid",
+      1
+    ],
+    "audit_rows": 32,
+    "event_rows": 1,
+    "median_ms": 12.413,
+    "p95_ms": 40.702,
+    "responses": [
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 25.604
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 9.237
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 9.649
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 13.676
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 12.897
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 40.702
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 11.928
+      },
+      {
+        "http": 200,
+        "decision": "accept",
+        "ms": 8.377
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 8.169
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 13.111
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 40.914
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 15.987
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 26.646
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 9.452
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 10.933
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 7.658
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 14.897
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 15.085
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 40.221
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 10.985
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 9.14
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 8.213
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 25.548
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 7.682
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 26.638
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 8.478
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 24.803
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 9.222
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 11.384
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 14.616
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 14.94
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 7.166
+      }
+    ]
+  },
+  {
+    "workers": 8,
+    "variant": "same_id",
+    "trial": 3,
+    "attempted": 32,
+    "completed": 32,
+    "errors": 0,
+    "accepted": 1,
+    "observed": [
+      "paid",
+      1
+    ],
+    "audit_rows": 32,
+    "event_rows": 1,
+    "median_ms": 14.898,
+    "p95_ms": 42.494,
+    "responses": [
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 25.6
+      },
+      {
+        "http": 200,
+        "decision": "accept",
+        "ms": 8.27
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 15.643
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 8.378
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 10.391
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 39.959
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 10.253
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 15.671
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 8.348
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 61.352
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 26.19
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 11.183
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 8.582
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 10.573
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 40.288
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 16.526
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 15.514
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 11.344
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 40.755
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 24.25
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 12.482
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 7.913
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 14.546
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 10.298
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 15.947
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 10.403
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 9.201
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 8.838
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 42.494
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 28.14
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 15.249
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 26.293
+      }
+    ]
+  },
+  {
+    "workers": 8,
+    "variant": "distinct_ids",
+    "trial": 1,
+    "attempted": 32,
+    "completed": 32,
+    "errors": 0,
+    "accepted": 1,
+    "observed": [
+      "paid",
+      1
+    ],
+    "audit_rows": 32,
+    "event_rows": 32,
+    "median_ms": 14.085,
+    "p95_ms": 39.062,
+    "responses": [
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 17.204
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 27.938
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 17.296
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 8.707
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 27.328
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 12.469
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 21.84
+      },
+      {
+        "http": 200,
+        "decision": "accept",
+        "ms": 11.203
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 8.157
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 24.014
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 41.212
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 13.523
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 14.865
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 24.734
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 9.111
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 7.5
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 9.664
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 15.111
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 7.502
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 23.519
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 13.265
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 6.748
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 38.318
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 9.664
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 39.062
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 13.045
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 8.484
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 7.137
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 23.277
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 14.646
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 24.501
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 7.229
+      }
+    ]
+  },
+  {
+    "workers": 8,
+    "variant": "distinct_ids",
+    "trial": 2,
+    "attempted": 32,
+    "completed": 32,
+    "errors": 0,
+    "accepted": 1,
+    "observed": [
+      "paid",
+      1
+    ],
+    "audit_rows": 32,
+    "event_rows": 32,
+    "median_ms": 12.889,
+    "p95_ms": 38.996,
+    "responses": [
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 24.596
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 14.906
+      },
+      {
+        "http": 200,
+        "decision": "accept",
+        "ms": 7.214
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 13.809
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 39.127
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 9.304
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 8.008
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 8.978
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 12.569
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 11.977
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 7.391
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 13.543
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 15.959
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 14.666
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 7.228
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 9.111
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 24.344
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 13.945
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 14.492
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 38.996
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 7.161
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 8.141
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 6.265
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 13.208
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 13.981
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 13.244
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 24.173
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 15.966
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 8.172
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 10.774
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 7.717
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 8.042
+      }
+    ]
+  },
+  {
+    "workers": 8,
+    "variant": "distinct_ids",
+    "trial": 3,
+    "attempted": 32,
+    "completed": 32,
+    "errors": 0,
+    "accepted": 1,
+    "observed": [
+      "paid",
+      1
+    ],
+    "audit_rows": 32,
+    "event_rows": 32,
+    "median_ms": 15.932,
+    "p95_ms": 60.811,
+    "responses": [
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 15.218
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 42.412
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 17.236
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 9.95
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 25.584
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 62.591
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 9.925
+      },
+      {
+        "http": 200,
+        "decision": "accept",
+        "ms": 10.291
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 60.325
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 15.988
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 24.024
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 17.302
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 14.223
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 38.756
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 10.895
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 9.213
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 15.876
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 9.554
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 26.84
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 60.811
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 41.663
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 14.222
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 8.638
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 8.597
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 25.521
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 40.943
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 16.961
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 9.116
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 11.009
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 25.677
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 7.43
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 15.462
+      }
+    ]
+  },
+  {
+    "workers": 32,
+    "variant": "same_id",
+    "trial": 1,
+    "attempted": 32,
+    "completed": 32,
+    "errors": 0,
+    "accepted": 1,
+    "observed": [
+      "paid",
+      1
+    ],
+    "audit_rows": 32,
+    "event_rows": 1,
+    "median_ms": 64.59,
+    "p95_ms": 129.515,
+    "responses": [
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 98.84
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 129.515
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 123.757
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 52.514
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 59.449
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 125.024
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 118.552
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 50.465
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 54.264
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 69.731
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 80.642
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 54.724
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 98.223
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 70.837
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 83.857
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 97.852
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 46.643
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 36.57
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 46.872
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 154.339
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 43.152
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 55.788
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 102.565
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 38.328
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 75.569
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 33.617
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 57.517
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 71.141
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 39.471
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 57.179
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 71.875
+      },
+      {
+        "http": 200,
+        "decision": "accept",
+        "ms": 29.313
+      }
+    ]
+  },
+  {
+    "workers": 32,
+    "variant": "same_id",
+    "trial": 2,
+    "attempted": 32,
+    "completed": 32,
+    "errors": 0,
+    "accepted": 1,
+    "observed": [
+      "paid",
+      1
+    ],
+    "audit_rows": 32,
+    "event_rows": 1,
+    "median_ms": 46.406,
+    "p95_ms": 82.702,
+    "responses": [
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 51.951
+      },
+      {
+        "http": 200,
+        "decision": "accept",
+        "ms": 19.847
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 25.418
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 34.908
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 62.43
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 45.812
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 38.074
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 42.074
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 48.109
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 52.056
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 56.395
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 54.453
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 93.859
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 42.7
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 22.909
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 63.118
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 47.617
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 37.937
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 45.398
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 30.685
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 82.702
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 18.635
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 37.566
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 29.034
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 47.0
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 54.694
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 68.4
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 61.488
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 31.084
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 69.5
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 34.997
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 71.608
+      }
+    ]
+  },
+  {
+    "workers": 32,
+    "variant": "same_id",
+    "trial": 3,
+    "attempted": 32,
+    "completed": 32,
+    "errors": 0,
+    "accepted": 1,
+    "observed": [
+      "paid",
+      1
+    ],
+    "audit_rows": 32,
+    "event_rows": 1,
+    "median_ms": 46.931,
+    "p95_ms": 92.998,
+    "responses": [
+      {
+        "http": 200,
+        "decision": "accept",
+        "ms": 17.933
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 64.079
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 36.145
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 28.836
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 36.338
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 22.679
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 101.908
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 44.973
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 76.71
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 58.175
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 57.004
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 65.362
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 46.664
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 34.173
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 50.394
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 83.089
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 78.318
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 47.347
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 84.675
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 36.087
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 47.199
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 19.551
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 26.481
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 60.503
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 42.559
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 25.95
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 56.581
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 36.695
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 37.347
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 77.054
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 39.761
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 92.998
+      }
+    ]
+  },
+  {
+    "workers": 32,
+    "variant": "distinct_ids",
+    "trial": 1,
+    "attempted": 32,
+    "completed": 32,
+    "errors": 0,
+    "accepted": 1,
+    "observed": [
+      "paid",
+      1
+    ],
+    "audit_rows": 32,
+    "event_rows": 32,
+    "median_ms": 88.677,
+    "p95_ms": 121.266,
+    "responses": [
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 89.524
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 91.864
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 92.072
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 109.222
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 71.59
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 121.266
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 95.935
+      },
+      {
+        "http": 200,
+        "decision": "accept",
+        "ms": 59.991
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 76.152
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 63.977
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 109.067
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 106.361
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 61.178
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 145.123
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 92.92
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 90.928
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 70.518
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 76.779
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 82.725
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 73.604
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 77.749
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 72.298
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 111.194
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 105.436
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 112.812
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 76.066
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 80.55
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 86.994
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 74.551
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 108.599
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 87.829
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 100.734
+      }
+    ]
+  },
+  {
+    "workers": 32,
+    "variant": "distinct_ids",
+    "trial": 2,
+    "attempted": 32,
+    "completed": 32,
+    "errors": 0,
+    "accepted": 1,
+    "observed": [
+      "paid",
+      1
+    ],
+    "audit_rows": 32,
+    "event_rows": 32,
+    "median_ms": 42.287,
+    "p95_ms": 95.866,
+    "responses": [
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 121.242
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 24.32
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 67.423
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 32.959
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 43.692
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 60.953
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 42.681
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 47.033
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 31.856
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 52.957
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 53.176
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 76.721
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 27.724
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 18.428
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 35.237
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 29.079
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 18.909
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 39.848
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 58.568
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 72.834
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 56.502
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 47.239
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 38.951
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 32.495
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 70.399
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 35.99
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 39.972
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 41.893
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 34.222
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 59.433
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 95.866
+      },
+      {
+        "http": 200,
+        "decision": "accept",
+        "ms": 14.638
+      }
+    ]
+  },
+  {
+    "workers": 32,
+    "variant": "distinct_ids",
+    "trial": 3,
+    "attempted": 32,
+    "completed": 32,
+    "errors": 0,
+    "accepted": 1,
+    "observed": [
+      "paid",
+      1
+    ],
+    "audit_rows": 32,
+    "event_rows": 32,
+    "median_ms": 53.095,
+    "p95_ms": 101.065,
+    "responses": [
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 50.893
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 74.159
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 87.865
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 119.286
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 46.378
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 99.613
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 68.364
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 75.852
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 52.013
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 40.443
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 71.928
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 33.655
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 101.065
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 27.33
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 33.808
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 54.684
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 33.72
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 36.098
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 23.107
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 54.177
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 34.377
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 61.567
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 43.75
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 44.406
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 38.352
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 56.346
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 92.852
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 41.923
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 67.831
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 83.037
+      },
+      {
+        "http": 200,
+        "decision": "ignore",
+        "ms": 57.442
+      },
+      {
+        "http": 200,
+        "decision": "accept",
+        "ms": 16.24
+      }
+    ]
+  }
+]

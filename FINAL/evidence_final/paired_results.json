@@ -1,0 +1,470 @@
+[
+  {
+    "case": "unsigned",
+    "source": "OWASP Webhook Security; CVE-2026-12654",
+    "mode": "baseline",
+    "expected": [
+      "pending",
+      0
+    ],
+    "observed": [
+      "paid",
+      1
+    ],
+    "matched": false,
+    "responses": [
+      [
+        200,
+        {
+          "decision": "accept",
+          "fulfillment_count": 1,
+          "order_status": "paid",
+          "reason": "order_updated"
+        }
+      ]
+    ],
+    "audit_rows": 1,
+    "event_rows": 0
+  },
+  {
+    "case": "unsigned",
+    "source": "OWASP Webhook Security; CVE-2026-12654",
+    "mode": "guard",
+    "expected": [
+      "pending",
+      0
+    ],
+    "observed": [
+      "pending",
+      0
+    ],
+    "matched": true,
+    "responses": [
+      [
+        401,
+        {
+          "decision": "reject",
+          "fulfillment_count": null,
+          "order_status": null,
+          "reason": "missing_auth_header"
+        }
+      ]
+    ],
+    "audit_rows": 1,
+    "event_rows": 0
+  },
+  {
+    "case": "wrong_amount",
+    "source": "OWASP Third Party Payment Gateway Integration",
+    "mode": "baseline",
+    "expected": [
+      "pending",
+      0
+    ],
+    "observed": [
+      "paid",
+      1
+    ],
+    "matched": false,
+    "responses": [
+      [
+        200,
+        {
+          "decision": "accept",
+          "fulfillment_count": 1,
+          "order_status": "paid",
+          "reason": "order_updated"
+        }
+      ]
+    ],
+    "audit_rows": 1,
+    "event_rows": 0
+  },
+  {
+    "case": "wrong_amount",
+    "source": "OWASP Third Party Payment Gateway Integration",
+    "mode": "guard",
+    "expected": [
+      "pending",
+      0
+    ],
+    "observed": [
+      "pending",
+      0
+    ],
+    "matched": true,
+    "responses": [
+      [
+        422,
+        {
+          "decision": "reject",
+          "fulfillment_count": 0,
+          "order_status": "pending",
+          "reason": "order_fields_mismatch"
+        }
+      ]
+    ],
+    "audit_rows": 1,
+    "event_rows": 0
+  },
+  {
+    "case": "retry",
+    "source": "Stripe webhook duplicate events; CWE-294",
+    "mode": "baseline",
+    "expected": [
+      "paid",
+      1
+    ],
+    "observed": [
+      "paid",
+      2
+    ],
+    "matched": false,
+    "responses": [
+      [
+        200,
+        {
+          "decision": "accept",
+          "fulfillment_count": 1,
+          "order_status": "paid",
+          "reason": "order_updated"
+        }
+      ],
+      [
+        200,
+        {
+          "decision": "accept",
+          "fulfillment_count": 2,
+          "order_status": "paid",
+          "reason": "order_updated"
+        }
+      ]
+    ],
+    "audit_rows": 2,
+    "event_rows": 0
+  },
+  {
+    "case": "retry",
+    "source": "Stripe webhook duplicate events; CWE-294",
+    "mode": "guard",
+    "expected": [
+      "paid",
+      1
+    ],
+    "observed": [
+      "paid",
+      1
+    ],
+    "matched": true,
+    "responses": [
+      [
+        200,
+        {
+          "decision": "accept",
+          "fulfillment_count": 1,
+          "order_status": "paid",
+          "reason": "order_updated"
+        }
+      ],
+      [
+        200,
+        {
+          "decision": "ignore",
+          "fulfillment_count": 1,
+          "order_status": "paid",
+          "reason": "duplicate_noop"
+        }
+      ]
+    ],
+    "audit_rows": 2,
+    "event_rows": 1
+  },
+  {
+    "case": "late_failure",
+    "source": "Stripe event ordering; CWE-841",
+    "mode": "baseline",
+    "expected": [
+      "paid",
+      1
+    ],
+    "observed": [
+      "failed",
+      1
+    ],
+    "matched": false,
+    "responses": [
+      [
+        200,
+        {
+          "decision": "accept",
+          "fulfillment_count": 1,
+          "order_status": "paid",
+          "reason": "order_updated"
+        }
+      ],
+      [
+        200,
+        {
+          "decision": "accept",
+          "fulfillment_count": 1,
+          "order_status": "failed",
+          "reason": "order_updated"
+        }
+      ]
+    ],
+    "audit_rows": 2,
+    "event_rows": 0
+  },
+  {
+    "case": "late_failure",
+    "source": "Stripe event ordering; CWE-841",
+    "mode": "guard",
+    "expected": [
+      "paid",
+      1
+    ],
+    "observed": [
+      "paid",
+      1
+    ],
+    "matched": true,
+    "responses": [
+      [
+        200,
+        {
+          "decision": "accept",
+          "fulfillment_count": 1,
+          "order_status": "paid",
+          "reason": "order_updated"
+        }
+      ],
+      [
+        200,
+        {
+          "decision": "ignore",
+          "fulfillment_count": 1,
+          "order_status": "paid",
+          "reason": "state_transition_not_allowed"
+        }
+      ]
+    ],
+    "audit_rows": 2,
+    "event_rows": 2
+  },
+  {
+    "case": "invalid_order_type",
+    "source": "RFC 8259; OWASP request validation",
+    "mode": "baseline",
+    "expected": [
+      "pending",
+      0
+    ],
+    "observed": [
+      "pending",
+      0
+    ],
+    "matched": true,
+    "responses": [
+      [
+        422,
+        {
+          "decision": "reject",
+          "fulfillment_count": null,
+          "order_status": null,
+          "reason": "invalid_string_field"
+        }
+      ]
+    ],
+    "audit_rows": 1,
+    "event_rows": 0
+  },
+  {
+    "case": "invalid_order_type",
+    "source": "RFC 8259; OWASP request validation",
+    "mode": "guard",
+    "expected": [
+      "pending",
+      0
+    ],
+    "observed": [
+      "pending",
+      0
+    ],
+    "matched": true,
+    "responses": [
+      [
+        422,
+        {
+          "decision": "reject",
+          "fulfillment_count": null,
+          "order_status": null,
+          "reason": "invalid_string_field"
+        }
+      ]
+    ],
+    "audit_rows": 1,
+    "event_rows": 0
+  },
+  {
+    "case": "float_overflow",
+    "source": "RFC 8259 numeric interoperability",
+    "mode": "baseline",
+    "expected": [
+      "pending",
+      0
+    ],
+    "observed": [
+      "paid",
+      1
+    ],
+    "matched": false,
+    "responses": [
+      [
+        200,
+        {
+          "decision": "accept",
+          "fulfillment_count": 1,
+          "order_status": "paid",
+          "reason": "order_updated"
+        }
+      ]
+    ],
+    "audit_rows": 1,
+    "event_rows": 0
+  },
+  {
+    "case": "float_overflow",
+    "source": "RFC 8259 numeric interoperability",
+    "mode": "guard",
+    "expected": [
+      "pending",
+      0
+    ],
+    "observed": [
+      "pending",
+      0
+    ],
+    "matched": true,
+    "responses": [
+      [
+        400,
+        {
+          "decision": "reject",
+          "fulfillment_count": null,
+          "order_status": null,
+          "reason": "nonfinite_json_constant"
+        }
+      ]
+    ],
+    "audit_rows": 1,
+    "event_rows": 0
+  },
+  {
+    "case": "unpaired_surrogate",
+    "source": "RFC 8259 Unicode interoperability",
+    "mode": "baseline",
+    "expected": [
+      "pending",
+      0
+    ],
+    "observed": [
+      "pending",
+      0
+    ],
+    "matched": true,
+    "responses": [
+      [
+        422,
+        {
+          "decision": "reject",
+          "fulfillment_count": null,
+          "order_status": null,
+          "reason": "invalid_string_field"
+        }
+      ]
+    ],
+    "audit_rows": 1,
+    "event_rows": 0
+  },
+  {
+    "case": "unpaired_surrogate",
+    "source": "RFC 8259 Unicode interoperability",
+    "mode": "guard",
+    "expected": [
+      "pending",
+      0
+    ],
+    "observed": [
+      "pending",
+      0
+    ],
+    "matched": true,
+    "responses": [
+      [
+        422,
+        {
+          "decision": "reject",
+          "fulfillment_count": null,
+          "order_status": null,
+          "reason": "invalid_string_field"
+        }
+      ]
+    ],
+    "audit_rows": 1,
+    "event_rows": 0
+  },
+  {
+    "case": "valid",
+    "source": "Stripe webhook delivery; OWASP Webhook Security",
+    "mode": "baseline",
+    "expected": [
+      "paid",
+      1
+    ],
+    "observed": [
+      "paid",
+      1
+    ],
+    "matched": true,
+    "responses": [
+      [
+        200,
+        {
+          "decision": "accept",
+          "fulfillment_count": 1,
+          "order_status": "paid",
+          "reason": "order_updated"
+        }
+      ]
+    ],
+    "audit_rows": 1,
+    "event_rows": 0
+  },
+  {
+    "case": "valid",
+    "source": "Stripe webhook delivery; OWASP Webhook Security",
+    "mode": "guard",
+    "expected": [
+      "paid",
+      1
+    ],
+    "observed": [
+      "paid",
+      1
+    ],
+    "matched": true,
+    "responses": [
+      [
+        200,
+        {
+          "decision": "accept",
+          "fulfillment_count": 1,
+          "order_status": "paid",
+          "reason": "order_updated"
+        }
+      ]
+    ],
+    "audit_rows": 1,
+    "event_rows": 1
+  }
+]

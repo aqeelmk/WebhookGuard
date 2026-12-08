@@ -1,0 +1,56 @@
+[
+  {
+    "phase": "before_commit",
+    "exit_code": 81,
+    "transport": "RemoteDisconnected",
+    "before": [
+      "pending",
+      0
+    ],
+    "audits_before": 0,
+    "events_before": 0,
+    "retry": [
+      200,
+      {
+        "decision": "accept",
+        "fulfillment_count": 1,
+        "order_status": "paid",
+        "reason": "order_updated"
+      }
+    ],
+    "after": [
+      "paid",
+      1
+    ],
+    "audits_after": 1,
+    "events_after": 1,
+    "passed": true
+  },
+  {
+    "phase": "after_commit",
+    "exit_code": 82,
+    "transport": "RemoteDisconnected",
+    "before": [
+      "paid",
+      1
+    ],
+    "audits_before": 1,
+    "events_before": 1,
+    "retry": [
+      200,
+      {
+        "decision": "ignore",
+        "fulfillment_count": 1,
+        "order_status": "paid",
+        "reason": "duplicate_noop"
+      }
+    ],
+    "after": [
+      "paid",
+      1
+    ],
+    "audits_after": 2,
+    "events_after": 1,
+    "passed": true
+  }
+]

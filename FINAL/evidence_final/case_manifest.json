@@ -1,0 +1,50 @@
+[
+  [
+    "unsigned",
+    "OWASP Webhook Security; CVE-2026-12654",
+    "pending",
+    0
+  ],
+  [
+    "wrong_amount",
+    "OWASP Third Party Payment Gateway Integration",
+    "pending",
+    0
+  ],
+  [
+    "retry",
+    "Stripe webhook duplicate events; CWE-294",
+    "paid",
+    1
+  ],
+  [
+    "late_failure",
+    "Stripe event ordering; CWE-841",
+    "paid",
+    1
+  ],
+  [
+    "invalid_order_type",
+    "RFC 8259; OWASP request validation",
+    "pending",
+    0
+  ],
+  [
+    "float_overflow",
+    "RFC 8259 numeric interoperability",
+    "pending",
+    0
+  ],
+  [
+    "unpaired_surrogate",
+    "RFC 8259 Unicode interoperability",
+    "pending",
+    0
+  ],
+  [
+    "valid",
+    "Stripe webhook delivery; OWASP Webhook Security",
+    "paid",
+    1
+  ]
+]

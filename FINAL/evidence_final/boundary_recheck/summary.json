@@ -1,0 +1,11 @@
+{
+  "test_type": "post-PR3 locally designed boundary and concurrency checks, not independently sourced/provider test",
+  "total_cases": 18,
+  "passed": 18,
+  "failed": [],
+  "total_http_requests": 82,
+  "stripe_provider_events": 0,
+  "multi_node_tests": 0,
+  "fault_injection_trials": 0,
+  "note": "Early parser/size rejections can occur before the audit table is written. No production claim."
+}

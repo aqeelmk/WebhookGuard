@@ -1,0 +1,74 @@
+[
+  {
+    "id": "valid_whitespace",
+    "objective": "Paid once for valid signed message with whitespace"
+  },
+  {
+    "id": "unicode_extra_field",
+    "objective": "Paid once with extra UTF-8 metadata"
+  },
+  {
+    "id": "boolean_amount",
+    "objective": "Reject boolean-as-amount"
+  },
+  {
+    "id": "fractional_amount",
+    "objective": "Reject fractional amount"
+  },
+  {
+    "id": "nan_amount",
+    "objective": "Reject non-standard numeric constant"
+  },
+  {
+    "id": "duplicate_nested_field",
+    "objective": "Reject repeated field in nested object"
+  },
+  {
+    "id": "signed_repeated_amount",
+    "objective": "Reject repeated top-level amount"
+  },
+  {
+    "id": "expired_310s",
+    "objective": "Reject signed message older than window"
+  },
+  {
+    "id": "future_310s",
+    "objective": "Reject signed message from future outside window"
+  },
+  {
+    "id": "same_id_new_encoding",
+    "objective": "Reject same ID signed again with different JSON bytes"
+  },
+  {
+    "id": "late_failure_after_paid",
+    "objective": "Ignore new failure after order is paid"
+  },
+  {
+    "id": "parallel_32_copies",
+    "objective": "Allow one fulfillment for a 32-request burst, max 8 concurrent deliveries"
+  },
+  {
+    "id": "parallel_32_event_ids",
+    "objective": "Allow one fulfillment for 32 distinct event IDs, max 8 concurrent deliveries"
+  },
+  {
+    "id": "unknown_order",
+    "objective": "Reject unknown order"
+  },
+  {
+    "id": "lowercase_currency",
+    "objective": "Reject currency field mismatch"
+  },
+  {
+    "id": "oversized_message",
+    "objective": "Reject request above body-size limit"
+  },
+  {
+    "id": "mutated_signature",
+    "objective": "Reject bad HMAC"
+  },
+  {
+    "id": "missing_signature",
+    "objective": "Reject missing signature"
+  }
+]

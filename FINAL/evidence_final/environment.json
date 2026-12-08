@@ -1,0 +1,7 @@
+{
+  "recorded_utc": "2026-12-08T09:02:00.644913+00:00",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "sqlite": "3.46.1",
+  "workload": "synthetic loopback; no payment-provider connection"
+}

@@ -56,3 +56,16 @@ For PR4:
 
 Run each command from the repository root with the
 appropriate cd command first.
+
+## Final Project
+
+[Final source code and experimental evidence](FINAL/)
+
+The final implementation includes the original regression
+tests, targeted parser checks, boundary tests, paired
+baseline and guarded evaluations, concurrency trials,
+and process recovery testing.
+
+Reproduction instructions and recorded experimental
+results are available in the FINAL directory.
+

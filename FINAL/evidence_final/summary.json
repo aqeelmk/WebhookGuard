@@ -1,0 +1,12 @@
+{
+  "paired_cases": 8,
+  "guard_matches": 8,
+  "baseline_matches": 3,
+  "burst_trials": 12,
+  "burst_attempted": 384,
+  "burst_completed": 384,
+  "burst_state_safe": 12,
+  "recovery_passed": 2,
+  "recovery_trials": 2,
+  "provider_native_events": 0
+}
